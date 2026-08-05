@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Ayandeep Singh 👋
 
-<!--
-**email2ayandeep/email2ayandeep** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 👨‍💻 About Me
 
-Here are some ideas to get you started:
+- 🎓 B.Tech CSE (2nd Year) @ USICT, GGSIPU
+- 💼 Full Stack Development Intern @ Apparrant Technologies
+- 🌱 Currently learning Full Stack Development
+- 🧠 Solving Data Structures & Algorithms in Python
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Skills
+
+- Python
+- C
+- Git & GitHub
+- HTML
+- CSS
+- JavaScript (Learning)
+
+## 🎯 Current Goals
+
+- Solve 300+ LeetCode problems
+- Build Full Stack Projects
+- Become a Software Engineer
