@@ -20,4 +20,4 @@
 
 - 🚀 Solve 300+ LeetCode problems
 - 🌐 Build Full Stack Projects
-- 💻 Become a Software Engineer
+- 💻 Become a AI Software Engineer
