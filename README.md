@@ -1,23 +1,23 @@
 # Hi, I'm Ayandeep Singh 👋
 
-## 👨‍💻 About Me
+🎓 B.Tech CSE (2nd Year) @ USICT, GGSIPU
 
-- 🎓 B.Tech CSE (2nd Year) @ USICT, GGSIPU
-- 💼 Full Stack Development Intern @ Apparrant Technologies
-- 🌱 Currently learning Full Stack Development
-- 🧠 Solving Data Structures & Algorithms in Python
+💼 Full Stack Development Intern @ Apparrant Technologies
 
-## 🛠️ Skills
+🌱 Currently learning Full Stack Development
+
+🧩 Solved 20 LeetCode problems in Python
+
+## 🛠️ Tech Stack
 
 - Python
 - C
 - Git & GitHub
-- HTML
-- CSS
+- HTML & CSS
 - JavaScript (Learning)
 
-## 🎯 Current Goals
+## 🎯 2026 Goals
 
-- Solve 300+ LeetCode problems
-- Build Full Stack Projects
-- Become a Software Engineer
+- 🚀 Solve 300+ LeetCode problems
+- 🌐 Build Full Stack Projects
+- 💻 Become a Software Engineer
